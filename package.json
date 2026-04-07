@@ -1,0 +1,22 @@
+{
+  "name": "lam-playwright-demo4",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shikichanel-stack/Lam-playwright-demo4.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/shikichanel-stack/Lam-playwright-demo4/issues"
+  },
+  "homepage": "https://github.com/shikichanel-stack/Lam-playwright-demo4#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.59.1",
+    "@types/node": "^25.5.2"
+  }
+}
